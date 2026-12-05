@@ -1,17 +1,17 @@
 {
   "format": 1,
   "channel": "preview",
-  "version": "0.1.0-preview.97.1",
-  "commit": "2641584",
-  "published_at": "2026-12-05T22:45:40Z",
+  "version": "0.1.0-preview.98.1",
+  "commit": "3c47f8d",
+  "published_at": "2026-12-05T23:00:18Z",
   "notes": [],
   "files": [
     {
       "platform": "windows-x86_64",
-      "name": "mart-0.1.0-preview.97.1-windows-x86_64-setup.exe",
-      "url": "https://github.com/hlorellium/mart-releases/releases/download/v0.1.0-preview.97.1/mart-0.1.0-preview.97.1-windows-x86_64-setup.exe",
-      "size": 25583828,
-      "sha256": "f6e98d597d48c3b4d854da311343c6cee8162a9990c72e28c2dacff481e23e44"
+      "name": "mart-0.1.0-preview.98.1-windows-x86_64-setup.exe",
+      "url": "https://github.com/hlorellium/mart-releases/releases/download/v0.1.0-preview.98.1/mart-0.1.0-preview.98.1-windows-x86_64-setup.exe",
+      "size": 25471602,
+      "sha256": "d2e1334521bf397bafb9564356bfd3b64d63ab442373532a4ca73e9a5992ca90"
     }
   ]
 }
